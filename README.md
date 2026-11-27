@@ -12,7 +12,7 @@
 # Instalación y Verificación
 
 1. Clona el repositorio en tu equipo local:
-   
+   ```
    git clone [https://github.com/josetech-32/Casper.git]
    cd Casper
    
